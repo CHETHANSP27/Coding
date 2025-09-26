@@ -1,2 +1,2 @@
 # Coding
-this repo is all coding practice and concepts
+this repo is all about coding practice and concepts
